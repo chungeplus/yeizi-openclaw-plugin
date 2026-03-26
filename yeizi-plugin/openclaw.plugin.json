@@ -1,0 +1,10 @@
+{
+  "id": "yeizi",
+  "channels": ["yeizi"],
+  "skills": [],
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {}
+  }
+}

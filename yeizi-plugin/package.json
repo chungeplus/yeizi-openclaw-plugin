@@ -1,0 +1,54 @@
+{
+  "name": "@openclaw/yeizi",
+  "version": "1.0.0",
+  "description": "Yeizi Channel 插件",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "dev": "tsc --watch",
+    "build": "tsc",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "ws": "^8.16.0",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "@types/ws": "^8.5.10",
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.2"
+  },
+  "peerDependencies": {
+    "openclaw": ">=2026.3.12"
+  },
+  "peerDependenciesMeta": {
+    "openclaw": {
+      "optional": true
+    }
+  },
+  "openclaw": {
+    "extensions": ["./index.ts"],
+    "channel": {
+      "id": "yeizi",
+      "label": "Yeizi",
+      "selectionLabel": "Yeizi",
+      "docsPath": "/channels/yeizi",
+      "docsLabel": "yeizi",
+      "blurb": "Yeizi Web Channel 插件",
+      "aliases": ["yeizi"],
+      "order": 100
+    },
+    "install": {
+      "npmSpec": "@openclaw/yeizi",
+      "localPath": "extensions/yeizi",
+      "defaultChoice": "npm"
+    }
+  }
+}
