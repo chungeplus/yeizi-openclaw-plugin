@@ -1,7 +1,7 @@
 {
   "name": "@openclaw/yeizi",
   "version": "1.0.0",
-  "description": "Yeizi Channel 插件",
+  "description": "基于 WebSocket 的 OpenClaw Channel 插件，提供 Web 对话接入与消息桥接能力",
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
@@ -41,7 +41,7 @@
       "selectionLabel": "Yeizi",
       "docsPath": "/channels/yeizi",
       "docsLabel": "yeizi",
-      "blurb": "Yeizi Web Channel 插件",
+      "blurb": "通过 WebSocket 将 Web 对话接入 OpenClaw 的 Channel 插件",
       "aliases": ["yeizi"],
       "order": 100
     },

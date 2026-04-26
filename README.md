@@ -1,4 +1,14 @@
-# Yeizi Channel 插件开发需求文档
+# Yeizi OpenClaw Plugin
+
+基于 WebSocket 的 OpenClaw Channel 插件项目，包含 Web 前端、后端桥接服务和 OpenClaw 插件三部分，用于把网页对话能力接入 OpenClaw，实现消息双向转发、鉴权与插件化部署。
+
+## 项目简介
+
+`yeizi-openclaw-plugin` 面向需要“浏览器对话界面 + OpenClaw Channel 插件”联动的接入场景。项目内置 Web 对话页面、后端服务和 `yeizi` 插件实现，开发者可以基于这套结构快速搭建从用户输入、消息转发到 AI 回复回传的完整链路。
+
+## 文档说明
+
+下方内容为当前项目的开发需求与架构说明。
 
 ## 1. 项目概述
 
